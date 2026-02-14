@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "FlappyBird",
+    "slug": "flappybird",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "backgroundColor": "#70C5CE"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.flappybird.game",
+      "requiresFullScreen": false
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#7ACD3F"
+      },
+      "package": "com.flappybird.game"
+    }
+  }
+}
